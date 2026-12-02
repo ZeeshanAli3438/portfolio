@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zeeshan Ali | Web Developer</title>
+  <meta name="description" content="Portfolio of Zeeshan Ali from Faisalabad: web development, AI tools and content creation.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Animated background (works without any video file) -->
+  <video id="bgvideo" autoplay muted loop playsinline><source src="bg.mp4" type="video/mp4"></video>
+  <div class="aurora"><i></i><i></i><i></i><i></i></div>
+  <canvas id="dots"></canvas>
+  <div class="grain"></div>
+  <div class="spot"></div>
+  <div class="progress" id="progress"></div>
+  <div class="cursor-ring" id="ring"></div>
+
+  <header class="top">
+    <nav>
+      <a class="logo" href="#home">ZA</a>
+      <button class="burger" id="burger" aria-label="Open menu">Menu</button>
+      <ul id="menu">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certificate">Certificate</a></li>
+        <li><a class="pill" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-text">
+        <p class="status"><span class="dot"></span>Available for work in Faisalabad</p>
+        <h1 id="name" aria-label="Zeeshan Ali">Zeeshan Ali</h1>
+        <p class="role">I am a <span id="typed"></span><span class="caret">|</span></p>
+        <p class="lead">I build small websites and use AI tools to create content, designs and videos.</p>
+        <div class="btns">
+          <a class="btn gold magnet" href="https://wa.me/923454928677" target="_blank" rel="noopener">Message on WhatsApp</a>
+          <a class="btn ghost magnet" href="#projects">See my projects</a>
+        </div>
+      </div>
+      <div class="orb" aria-hidden="true"><div class="ring r1"></div><div class="ring r2"></div><div class="core"><span>ZA</span></div></div>
+    </section>
+
+    <div class="marquee" aria-label="Skills">
+      <div class="track" id="track">
+        <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Python</span><span>C#</span><span>ASP.NET Core</span>
+        <span>ChatGPT</span><span>Claude</span><span>Gemini</span><span>Google Flow</span><span>CapCut</span><span>Canva</span>
+      </div>
+    </div>
+
+    <section id="about" class="reveal">
+      <h2>About me</h2>
+      <div class="two">
+        <div class="glass tilt">
+          <p>I am a fresher from Faisalabad. I completed a Python and Web Development course, and I like building things I can show people.</p>
+          <p>I worked 2.5 years in bus parking and security, where I learned discipline and responsibility. Now I want a job where I can keep learning and work with a team.</p>
+        </div>
+        <div class="stats">
+          <div class="glass tilt"><b data-to="2.5" data-dec="1">0</b><span>Years of work experience</span></div>
+          <div class="glass tilt"><b data-to="5" data-suffix="+">0</b><span>AI tools I use</span></div>
+          <div class="glass tilt"><b data-to="1">0</b><span>Certificate</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="reveal">
+      <h2>Skills</h2>
+      <div class="grid">
+        <div class="glass tilt"><h3>Web development</h3><p>HTML, CSS, JavaScript, Bootstrap, Python, C#, ASP.NET Core</p></div>
+        <div class="glass tilt"><h3>AI tools</h3><p>ChatGPT, Claude, Gemini, Google Flow, Arena</p></div>
+        <div class="glass tilt"><h3>Content creation</h3><p>Video editing in CapCut, Canva designs, script writing</p></div>
+        <div class="glass tilt"><h3>Computer</h3><p>Windows, basic MS Office, Google Sheets data entry</p></div>
+      </div>
+    </section>
+
+    <section id="projects" class="reveal">
+      <h2>Projects</h2>
+      <article class="glass project tilt">
+        <div>
+          <h3>Trading Journal</h3>
+          <p>A web app to record daily trades. It calculates risk to reward and shows win rate and total profit.</p>
+          <p class="tech">HTML, CSS, JavaScript</p>
+        </div>
+        <a class="btn gold magnet" href="https://github.com/YOUR-USERNAME/trading-journal" target="_blank" rel="noopener">View code on GitHub</a>
+      </article>
+    </section>
+
+    <section id="certificate" class="reveal">
+      <h2>Certificate</h2>
+      <div class="glass cert tilt">
+        <h3>Python / Web Development</h3>
+        <p>Birdview Logic Academy, Faisalabad. Issued April 2025.</p>
+      </div>
+    </section>
+
+    <section id="contact" class="reveal">
+      <h2>Let's work together</h2>
+      <p>Send me a message and I will reply as soon as I can.</p>
+      <a class="big" href="https://wa.me/923454928677" target="_blank" rel="noopener">WhatsApp: 0345 4928677</a>
+      <a class="big" href="mailto:za03454928@gmail.com">Email: za03454928@gmail.com</a>
+    </section>
+  </main>
+
+  <footer>Zeeshan Ali, Faisalabad, Pakistan</footer>
+  <script src="script.js"></script>
+</body>
+</html>
